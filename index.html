@@ -7,7 +7,7 @@
   </head>
   <body>
     <h1>Vinci's Job Tracker Site</h1>
-    <form action="jobAdd.js">
+    <form>
       <label for="jobTitle">Job:</label>
       <input id="jobTitle" type="text" />
       <label for="company">Company:</label>
@@ -15,8 +15,8 @@
       <label for="status">Status:</label>
       <input id="status" type="text" />
       <input type="submit" />
+      <button type="submit" id="addJob">Add Job!</button>
     </form>
-    <button onclick="addJob('job')">Add Job!</button>
     <script src="jobAdd.js"></script>
     <table>
       <tr>
@@ -31,9 +31,5 @@
         <td>Job2</td>
       </tr>
     </table>
-    <form action="">
-      <label for="">Company</label><input type="text" />
-      <label for="">Role</label><input type="text" />
-    </form>
   </body>
 </html>
